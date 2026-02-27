@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Alejandro Camus · CV</title>
+    <meta name="description" content="Alejandro Camus · Product Manager · AI First Builder" />
+    <style>
+      :root{
+        --bg:#ffffff;
+        --ink:#0f172a;
+        --muted:#475569;
+        --card:#f8fafc;
+        --line:#e2e8f0;
+        --accent:#2563eb;
+        --radius:14px;
+        --shadow: 0 10px 25px rgba(2,6,23,.06);
+      }
+      *{ box-sizing:border-box; }
+      html,body{ margin:0; padding:0; background:var(--bg); color:var(--ink); font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, "Apple Color Emoji","Segoe UI Emoji"; }
+      a{ color:var(--accent); text-decoration:none; }
+      a:hover{ text-decoration:underline; }
+      .wrap{ max-width: 980px; margin: 0 auto; padding: 28px 18px 60px; }
+      .topbar{
+        display:flex; align-items:center; justify-content:space-between; gap:14px;
+        border:1px solid var(--line); background: #fff; border-radius: var(--radius);
+        padding: 14px 14px; box-shadow: var(--shadow);
+        position: sticky; top: 12px; z-index: 10;
+      }
+      .brand{ display:flex; align-items:center; gap:10px; min-width: 0; }
+      .dot{ width:10px; height:10px; border-radius:999px; background: var(--accent); }
+      .brand b{ font-size: 14px; letter-spacing: .2px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+      nav{ display:flex; gap:8px; flex-wrap:wrap; justify-content:flex-end; }
+      .btn{
+        display:inline-flex; align-items:center; gap:8px;
+        padding: 10px 12px; border:1px solid var(--line);
+        border-radius: 999px; background: #fff; color: var(--ink);
+        font-weight: 600; font-size: 13px;
+      }
+      .btn[aria-current="page"]{ border-color: rgba(37,99,235,.35); background: rgba(37,99,235,.08); color: #0b2a7a; }
+
+      .grid{ display:grid; grid-template-columns: 1.25fr .75fr; gap: 18px; margin-top: 18px; }
+      @media (max-width: 860px){
+        .grid{ grid-template-columns: 1fr; }
+        nav{ width:100%; justify-content:flex-start; }
+        .topbar{ position: static; }
+      }
+
+      .stack{ display:flex; flex-direction:column; gap: 14px; margin-top: 18px; }
+
+      .card{
+        border:1px solid var(--line); border-radius: var(--radius);
+        background: var(--card); box-shadow: var(--shadow);
+        padding: 18px;
+      }
+      h1{ margin: 0 0 6px; font-size: 34px; line-height: 1.1; letter-spacing: -0.6px; }
+      h2{ margin:0 0 8px; font-size: 18px; }
+      h3{ margin: 14px 0 8px; font-size: 15px; }
+      .subtitle{ color:var(--muted); font-size: 14px; margin: 0 0 12px; }
+      .tagline{ font-size: 16px; font-weight: 700; margin: 0 0 8px; }
+      .lede{ color: var(--ink); margin: 10px 0 0; line-height: 1.55; }
+      .muted{ color: var(--muted); }
+
+      .pillrow{ display:flex; flex-wrap:wrap; gap:8px; margin-top: 14px; }
+      .pill{
+        display:inline-flex; align-items:center;
+        border:1px solid var(--line); border-radius:999px;
+        background:#fff; padding: 8px 10px; font-size: 12px; font-weight: 600; color: var(--ink);
+      }
+      .sectionTitle{ font-size: 12px; letter-spacing: .18em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+      .list{ margin: 0; padding-left: 18px; }
+      .list li{ margin: 6px 0; line-height: 1.45; }
+
+      .kv{ display:grid; grid-template-columns: 110px 1fr; gap: 10px; margin-top: 10px; }
+      .kv div{ padding: 8px 0; border-top: 1px solid var(--line); }
+      .kv div:nth-child(1), .kv div:nth-child(2){ border-top:none; padding-top:0; }
+      .k{ color: var(--muted); font-size: 12px; }
+      .v{ font-weight: 650; }
+
+      .twoCols{ display:grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+      @media (max-width: 560px){ .twoCols{ grid-template-columns: 1fr; } }
+
+      .miniCard{ background:#fff; border:1px solid var(--line); border-radius: 12px; padding: 12px; }
+      .miniCard b{ display:block; margin-bottom: 6px; }
+      .miniCard p{ margin:0; color: var(--muted); font-size: 13px; line-height: 1.4; }
+
+      .cols{ display:grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+      @media (max-width: 860px){ .cols{ grid-template-columns: 1fr; } }
+      .divider{ height:1px; background: var(--line); margin: 12px 0; }
+
+      /* "two pages" inside one file */
+      [data-page]{ display:none; }
+      [data-page].is-active{ display:block; }
+    </style>
+  </head>
+
+  <body>
+    <div class="wrap">
+      <header class="topbar">
+        <div class="brand">
+          <span class="dot" aria-hidden="true"></span>
+          <b>Alejandro Camus · CV</b>
+        </div>
+        <nav aria-label="Primary">
+          <a class="btn" href="#profile" data-link="profile">Profile</a>
+          <a class="btn" href="#experience" data-link="experience">Experience</a>
+        </nav>
+      </header>
+
+      <!-- PAGE 1: PROFILE (default) -->
+      <section data-page="profile" class="is-active" aria-label="Profile page">
+        <main class="grid">
+          <section class="card" aria-label="Profile">
+            <h1>Alejandro Camus</h1>
+            <p class="subtitle">Europe</p>
+            <p class="tagline">Product Manager | AI-First Builder</p>
+
+            <p class="lede">Product Manager with 8 years in the software industry across engineering, hardware QA, and product leadership.</p>
+            <p class="lede">AI-native thinker who prototypes in code, drives automation across teams, and designs systems that reduce operational friction. Strong at bridging engineering, UX, and sales while maintaining speed and product quality.</p>
+            <p class="lede">Currently leading AI adoption initiatives and 0→1 compliance product development in a B2B SaaS environment.</p>
+
+            <div class="pillrow" aria-label="Quick strengths">
+              <span class="pill">0→1 Ownership</span>
+              <span class="pill">AI Adoption</span>
+              <span class="pill">Automation Pipelines</span>
+              <span class="pill">UX Flow Design</span>
+              <span class="pill">Sales Enablement</span>
+              <span class="pill">Systems Thinking</span>
+            </div>
+
+            <div class="muted" style="margin-top:18px; font-size:12px;">Use the navigation to switch pages.</div>
+          </section>
+
+          <aside class="card" aria-label="Links and summary">
+            <p class="sectionTitle">Links</p>
+            <div class="kv">
+              <div class="k">LinkedIn</div>
+              <div class="v"><a href="https://www.linkedin.com/in/alejandrocamus/" target="_blank" rel="noreferrer">linkedin.com/in/alejandrocamus</a></div>
+
+              <div class="k">GitHub</div>
+              <div class="v"><a href="https://github.com/arjuna-dev" target="_blank" rel="noreferrer">github.com/arjuna-dev</a></div>
+            </div>
+
+            <div style="height:14px"></div>
+
+            <p class="sectionTitle">Product capabilities</p>
+            <ul class="list">
+              <li>0→1 feature development</li>
+              <li>Discovery through competitor research</li>
+              <li>Technical spec writing</li>
+              <li>Flow design collaboration</li>
+              <li>Sales enablement</li>
+              <li>AI-first workflow redesign</li>
+              <li>Automation systems thinking</li>
+            </ul>
+
+            <div style="height:14px"></div>
+
+            <p class="sectionTitle">Additional information</p>
+            <ul class="list">
+              <li>Experience working across distributed teams</li>
+              <li>Strong written clarity and structured communication</li>
+              <li>Bias toward speed, leverage, and system simplification</li>
+            </ul>
+          </aside>
+        </main>
+      </section>
+
+      <!-- PAGE 2: EXPERIENCE -->
+      <section data-page="experience" aria-label="Experience page">
+        <main class="stack">
+          <section class="card" aria-label="Experience summary">
+            <h1 style="font-size:26px; margin-bottom:6px;">Experience</h1>
+            <p class="muted" style="margin:0; font-size:13px; line-height:1.45;">
+              Product leadership, AI-first workflows, and automation systems in B2B SaaS. Background across engineering and hardware QA.
+            </p>
+            <div class="pillrow" aria-label="Highlights" style="margin-top:12px;">
+              <span class="pill">ISO27001</span>
+              <span class="pill">NIS2</span>
+              <span class="pill">0→1 Product</span>
+              <span class="pill">LLM Automation</span>
+              <span class="pill">Prototyping Culture</span>
+            </div>
+          </section>
+
+          <section class="card" aria-label="heyData role">
+            <h2>Product Manager</h2>
+            <p class="muted" style="margin:0 0 10px; font-size:13px;"><b>heyData</b> · 2 years · B2B SaaS (Compliance, Security)</p>
+            <p class="muted" style="margin:0; font-size:13px; line-height:1.45;">Lead product initiatives across ISO27001 and NIS2 compliance offerings. Work with 10 engineers, typically leading 1–2 squads of 2 engineers each.</p>
+
+            <div class="divider"></div>
+
+            <h3>Drove ISO27001 Assets Feature (0→1 Ownership)</h3>
+            <p class="muted" style="margin:0 0 10px; font-size:13px;">Led development and rollout of a new Assets module.</p>
+
+            <div class="cols">
+              <div class="miniCard">
+                <b>Scope</b>
+                <ul class="list">
+                  <li>Cloud provider integrations</li>
+                  <li>Developed desktop script for clients to track employee devices</li>
+                  <li>UX flow design in collaboration with design team</li>
+                  <li>Technical specs and cross-team alignment</li>
+                </ul>
+              </div>
+              <div class="miniCard">
+                <b>Responsibilities</b>
+                <ul class="list">
+                  <li>Defined feature scope and roadmap</li>
+                  <li>Conducted competitor research</li>
+                  <li>Wrote detailed implementation specs</li>
+                  <li>Coordinated engineers and UX, designed UX flows and user journey</li>
+                  <li>Enabled sales with platform testing access for prospects</li>
+                </ul>
+              </div>
+            </div>
+
+            <div style="height:12px"></div>
+
+            <div class="miniCard">
+              <b>Result</b>
+              <ul class="list">
+                <li>Strengthened ISO27001 automation offering</li>
+                <li>Expanded compliance coverage for customers</li>
+                <li>Increased internal alignment between product, UX, and engineering</li>
+              </ul>
+            </div>
+
+            <div class="divider"></div>
+
+            <h3>AI Adoption Driver</h3>
+            <ul class="list">
+              <li>Act as internal AI lead driving operational leverage across teams.</li>
+              <li>Implemented a 1 week challenge to write production code 100% with LLMs to increase adoption.</li>
+            </ul>
+
+            <h3>Developed LLM Automation Pipelines</h3>
+            <ul class="list">
+              <li>Automated trainings generation (previously manual upload + formatting workflow).</li>
+              <li>Built LLM-powered translation and styling pipeline for compliance documents (translation and HTML/CSS styling in one step).</li>
+              <li>Wrote script to give specific Notion context to LLMs to power up management of Projects, Milestones and User Stories.</li>
+            </ul>
+
+            <h3>Implemented and Promoting AI Prototyping Culture</h3>
+            <ul class="list">
+              <li>Adopted and promote a workflow to use vibe-coding to create live prototypes directly in the codebase.</li>
+              <li>Increased adoption of LLM-assisted coding beyond engineering.</li>
+            </ul>
+
+            <h3>Prototyping LLM-Driven Adaptive Survey Redesign</h3>
+            <div class="cols">
+              <div class="miniCard">
+                <b>Current</b>
+                <ul class="list">
+                  <li>Static survey</li>
+                  <li>Placeholder-based document generation</li>
+                </ul>
+              </div>
+              <div class="miniCard">
+                <b>Proposed</b>
+                <ul class="list">
+                  <li>Adaptive LLM-powered survey styled after Typeform</li>
+                  <li>Context-aware question logic</li>
+                  <li>Dynamic document generation adapting to users' needs</li>
+                </ul>
+              </div>
+            </div>
+            <div style="height:10px"></div>
+            <div class="miniCard">
+              <b>Goal</b>
+              <p>Reimagine our intake system workflows with AI-native architecture.</p>
+            </div>
+
+            <div class="divider"></div>
+
+            <h3>Ongoing AI Initiatives</h3>
+            <ul class="list">
+              <li>Increase LLM coding adoption</li>
+              <li>Reimagine our platform from the ground up as an AI-native SaaS</li>
+              <li>Implement openClaw internally to investigate internal use cases as well as possible user-facing features</li>
+            </ul>
+          </section>
+
+          <section class="card" aria-label="Previous experience">
+            <h2>Previous Experience</h2>
+
+            <h3>Hardware QA Engineer</h3>
+            <p class="muted" style="margin:0 0 8px; font-size:13px;"><b>Native Instruments</b> · 2 years</p>
+            <p class="muted" style="margin:0 0 10px; font-size:13px;">Led aftertouch feature implementation from QA perspective.</p>
+            <ul class="list">
+              <li>Coordinated cross-functional rollout</li>
+              <li>Worked closely with UX on validation and user testing</li>
+              <li>Ensured performance and reliability of hardware feature</li>
+              <li>Contributed to quality standards for production hardware</li>
+            </ul>
+            <p class="muted" style="margin:10px 0 0; font-size:13px;">Built strong intuition for product craft, tactile UX, and system-level quality.</p>
+
+            <div class="divider"></div>
+
+            <h3>Software Engineering Background</h3>
+            <p class="muted" style="margin:0 0 10px; font-size:13px;">Experience across:</p>
+            <ul class="list">
+              <li>Web development</li>
+              <li>Python</li>
+              <li>Automation scripting</li>
+              <li>Prototyping within production environments</li>
+              <li>Usage of AI APIs</li>
+              <li>Hardware prototyping and QA</li>
+            </ul>
+          </section>
+
+          <section class="card" aria-label="Skills">
+            <h2>Technical & AI Skills</h2>
+            <p class="muted" style="margin:0 0 10px; font-size:13px;"><b>Product & Operations</b></p>
+            <ul class="list">
+              <li>Product discovery</li>
+              <li>Technical specification writing</li>
+              <li>Cross-functional leadership</li>
+              <li>Feature rollout coordination</li>
+              <li>Competitor analysis</li>
+            </ul>
+          </section>
+        </main>
+      </section>
+    </div>
+
+    <script>
+      const pages = Array.from(document.querySelectorAll('[data-page]'))
+      const links = Array.from(document.querySelectorAll('a[data-link]'))
+
+      function setActive(pageName){
+        pages.forEach(p => p.classList.toggle('is-active', p.getAttribute('data-page') === pageName))
+        links.forEach(a => {
+          const isActive = a.getAttribute('data-link') === pageName
+          if (isActive) a.setAttribute('aria-current','page')
+          else a.removeAttribute('aria-current')
+        })
+      }
+
+      function resolvePageFromHash(){
+        const raw = (location.hash || '').replace('#','').trim()
+        return (raw === 'experience' || raw === 'profile') ? raw : 'profile'
+      }
+
+      window.addEventListener('hashchange', () => setActive(resolvePageFromHash()))
+
+      // Default is Profile
+      if (!location.hash) location.hash = '#profile'
+      setActive(resolvePageFromHash())
+    </script>
+  </body>
+</html>
